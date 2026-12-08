@@ -1,0 +1,23 @@
+{
+  "segments": {"lapsed": 4, "high_value": 2, "all": 5},
+  "campaign": {"recipients": 4},
+  "replies": [
+    ["+911111111111", "STOP"],
+    ["+912222222222", "yes, send it"],
+    ["+913333333333", "how much is it?"],
+    ["+915555555555", "I want to talk to a person"]
+  ],
+  "report": {
+    "total": 4,
+    "delivered": 4,
+    "replied": 4,
+    "converted": 1,
+    "unsubscribed": 1,
+    "failed": 0,
+    "reply_rate": 1.0,
+    "conversion_rate": 0.25
+  },
+  "events": {"sent": 4, "reply": 4, "handoff": 1},
+  "unsubscribed_phone": "+911111111111",
+  "idempotent_sent_after_redispatch": 4
+}

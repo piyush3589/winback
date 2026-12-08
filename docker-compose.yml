@@ -1,0 +1,76 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: winback
+      POSTGRES_PASSWORD: winback
+      POSTGRES_DB: winback
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./db/migrations:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U winback -d winback"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+
+  api:
+    build: .
+    command: uvicorn winback.api:app --host 0.0.0.0 --port 8000
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      WINBACK_DATABASE_URL: postgresql+psycopg2://winback:winback@db:5432/winback
+      WINBACK_REDIS_URL: redis://redis:6379/0
+      WINBACK_CELERY_BROKER_URL: redis://redis:6379/0
+      WINBACK_CELERY_RESULT_BACKEND: redis://redis:6379/0
+      WINBACK_LOG_LEVEL: INFO
+    ports:
+      - "8000:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/healthz', timeout=3)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+  worker:
+    build: .
+    command: celery -A winback.tasks:celery_app worker --loglevel=info
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      WINBACK_DATABASE_URL: postgresql+psycopg2://winback:winback@db:5432/winback
+      WINBACK_REDIS_URL: redis://redis:6379/0
+      WINBACK_CELERY_BROKER_URL: redis://redis:6379/0
+      WINBACK_CELERY_RESULT_BACKEND: redis://redis:6379/0
+      WINBACK_LOG_LEVEL: INFO
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      disable: true
+
+volumes:
+  pgdata:

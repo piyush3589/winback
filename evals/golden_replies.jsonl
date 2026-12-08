@@ -1,0 +1,25 @@
+{"id": "r01", "text": "STOP", "expected_label": "unsubscribe"}
+{"id": "r02", "text": "please unsubscribe me", "expected_label": "unsubscribe"}
+{"id": "r03", "text": "opt out", "expected_label": "unsubscribe"}
+{"id": "r04", "text": "Remove me from this list", "expected_label": "unsubscribe"}
+{"id": "r05", "text": "do not contact me again", "expected_label": "unsubscribe"}
+{"id": "r06", "text": "cancel my subscription", "expected_label": "unsubscribe"}
+{"id": "r07", "text": "no, stop texting me", "expected_label": "unsubscribe"}
+{"id": "r08", "text": "can I talk to a real person?", "expected_label": "human"}
+{"id": "r09", "text": "I'd like to speak to an agent", "expected_label": "human"}
+{"id": "r10", "text": "connect me to support", "expected_label": "human"}
+{"id": "r11", "text": "yes", "expected_label": "interested"}
+{"id": "r12", "text": "yeah, sounds good", "expected_label": "interested"}
+{"id": "r13", "text": "sign me up", "expected_label": "interested"}
+{"id": "r14", "text": "why not, count me in", "expected_label": "interested"}
+{"id": "r15", "text": "I'm interested", "expected_label": "interested"}
+{"id": "r16", "text": "no thanks", "expected_label": "not_interested"}
+{"id": "r17", "text": "not interested", "expected_label": "not_interested"}
+{"id": "r18", "text": "maybe later", "expected_label": "not_interested"}
+{"id": "r19", "text": "no, not right now", "expected_label": "not_interested"}
+{"id": "r20", "text": "what's the price?", "expected_label": "question"}
+{"id": "r21", "text": "how much is the discount", "expected_label": "question"}
+{"id": "r22", "text": "when does the offer end", "expected_label": "question"}
+{"id": "r23", "text": "hello", "expected_label": "unknown"}
+{"id": "r24", "text": "ok", "expected_label": "unknown"}
+{"id": "r25", "text": "", "expected_label": "unknown"}

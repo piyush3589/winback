@@ -1,0 +1,7 @@
+id,name,email,phone,locale,opted_out
+c1,Priya,priya@example.com,+911111111111,en,0
+c2,Ravi,ravi@example.com,+912222222222,en,0
+c3,Anita,anita@example.com,+913333333333,en,0
+c4,Sam,sam@example.com,+914444444444,en,0
+c5,Divya,divya@example.com,+915555555555,en,0
+c6,Opted Out,opted@example.com,+916666666666,en,1
