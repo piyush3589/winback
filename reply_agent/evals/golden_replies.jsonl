@@ -1,0 +1,24 @@
+{"phone": "+911111111111", "text": "STOP", "label": "unsubscribe", "status": "unsubscribed", "tools": []}
+{"phone": "+911111111111", "text": "unsubscribe me", "label": "unsubscribe", "status": "unsubscribed", "tools": []}
+{"phone": "+911111111111", "text": "please opt out", "label": "unsubscribe", "status": "unsubscribed", "tools": []}
+{"phone": "+911111111111", "text": "remove me", "label": "unsubscribe", "status": "unsubscribed", "tools": []}
+{"phone": "+915555555555", "text": "can I talk to a real person?", "label": "human", "status": "replied", "tools": ["escalate_to_human"]}
+{"phone": "+915555555555", "text": "I want to speak to a human", "label": "human", "status": "replied", "tools": ["escalate_to_human"]}
+{"phone": "+915555555555", "text": "call me please", "label": "human", "status": "replied", "tools": ["escalate_to_human"]}
+{"phone": "+912222222222", "text": "yes", "label": "interested", "status": "converted", "tools": ["apply_offer"]}
+{"phone": "+912222222222", "text": "yes, send it", "label": "interested", "status": "converted", "tools": ["apply_offer"]}
+{"phone": "+912222222222", "text": "sounds good", "label": "interested", "status": "converted", "tools": ["apply_offer"]}
+{"phone": "+912222222222", "text": "I'm interested", "label": "interested", "status": "converted", "tools": ["apply_offer"]}
+{"phone": "+912222222222", "text": "count me in", "label": "interested", "status": "converted", "tools": ["apply_offer"]}
+{"phone": "+912222222222", "text": "why not", "label": "interested", "status": "converted", "tools": ["apply_offer"]}
+{"phone": "+913333333333", "text": "do you have a discount?", "label": "interested", "status": "converted", "tools": ["list_offers", "apply_offer"]}
+{"phone": "+913333333333", "text": "how much is it?", "label": "interested", "status": "converted", "tools": ["list_offers", "apply_offer"]}
+{"phone": "+913333333333", "text": "what offers do you have?", "label": "interested", "status": "converted", "tools": ["list_offers", "apply_offer"]}
+{"phone": "+912222222222", "text": "no thanks", "label": "not_interested", "status": "replied", "tools": []}
+{"phone": "+912222222222", "text": "not interested", "label": "not_interested", "status": "replied", "tools": []}
+{"phone": "+912222222222", "text": "maybe later", "label": "not_interested", "status": "replied", "tools": []}
+{"phone": "+912222222222", "text": "no", "label": "not_interested", "status": "replied", "tools": []}
+{"phone": "+913333333333", "text": "hello", "label": "unknown", "status": "replied", "tools": []}
+{"phone": "+913333333333", "text": "ok", "label": "unknown", "status": "replied", "tools": []}
+{"phone": "+913333333333", "text": "hmm", "label": "unknown", "status": "replied", "tools": []}
+{"phone": "+919999999999", "text": "hello", "handled": false, "label": null, "status": null, "tools": []}
